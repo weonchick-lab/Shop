@@ -1,0 +1,14 @@
+D:\Юніті\Vs code проекти\project\bin\Debug\net9.0\project.exe
+D:\Юніті\Vs code проекти\project\bin\Debug\net9.0\project.deps.json
+D:\Юніті\Vs code проекти\project\bin\Debug\net9.0\project.runtimeconfig.json
+D:\Юніті\Vs code проекти\project\bin\Debug\net9.0\project.dll
+D:\Юніті\Vs code проекти\project\bin\Debug\net9.0\project.pdb
+D:\Юніті\Vs code проекти\project\obj\Debug\net9.0\project.GeneratedMSBuildEditorConfig.editorconfig
+D:\Юніті\Vs code проекти\project\obj\Debug\net9.0\project.AssemblyInfoInputs.cache
+D:\Юніті\Vs code проекти\project\obj\Debug\net9.0\project.AssemblyInfo.cs
+D:\Юніті\Vs code проекти\project\obj\Debug\net9.0\project.csproj.CoreCompileInputs.cache
+D:\Юніті\Vs code проекти\project\obj\Debug\net9.0\project.dll
+D:\Юніті\Vs code проекти\project\obj\Debug\net9.0\refint\project.dll
+D:\Юніті\Vs code проекти\project\obj\Debug\net9.0\project.pdb
+D:\Юніті\Vs code проекти\project\obj\Debug\net9.0\project.genruntimeconfig.cache
+D:\Юніті\Vs code проекти\project\obj\Debug\net9.0\ref\project.dll
